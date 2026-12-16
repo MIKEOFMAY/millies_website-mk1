@@ -289,7 +289,7 @@ const SFX_FILES = [
   "assets/sound/button_bubble_1.mp3",
   "assets/sound/button_bubble_3.wav",
   "assets/sound/button_bubble_5.wav",
-  "assets/sound/button_bubble_8.mp3"
+  "assets/sound/button_bubble_8~"
 ];
 (function () {
   const toggle = document.getElementById("soundToggle");
